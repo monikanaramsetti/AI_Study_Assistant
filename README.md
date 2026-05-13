@@ -1,4 +1,4 @@
-# Chitraguptha
+# AI STUDY ASSISTANT 
 
 Your AI-powered academic assistant to streamline student life. Automatically sync your university Google accounts to fetch emails and Google Classroom assignments. Leverage Prolog for intelligent tracking and scoring, and Gemini AI for generating optimized 7-day study plans.
 
